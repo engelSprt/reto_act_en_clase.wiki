@@ -14,6 +14,10 @@ Desarrollo:
 En este caso se decidió realizar la figura de pacman, para esto decidió realizar una clase pacman, que principalmente tiene como atributos, color (c), posición(xpos, ypos), velocidad(xspeed), y un color de background(R, G, B).
 
 ```C
+
+https://user-images.githubusercontent.com/100887194/156814586-86d4d42d-6ae2-4ecc-831e-03b6cf72c85b.mp4
+
+
   color c;
   float xpos;
   float ypos;
