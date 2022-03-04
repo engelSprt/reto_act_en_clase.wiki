@@ -1,3 +1,8 @@
+
+
+https://user-images.githubusercontent.com/100887194/156815123-fc2895bf-e2ad-4f96-ad69-0d9d036d01af.mp4
+
+
 Welcome to the reto_act_en_clase wiki!
 
 
@@ -110,7 +115,11 @@ Creamos una figura nueva, en la función setup:
 ```C
 void setup() {
   size(680,680);
-  pacman1 = new Pacman(color(255, 255, 0),300,300,2,190,190,190);  
+  pacman1 
+
+https://user-images.githubusercontent.com/100887194/156815332-e03e0cb3-9b82-416d-8629-1097293578b4.mp4
+
+= new Pacman(color(255, 255, 0),300,300,2,190,190,190);  
 }
 ```
 
